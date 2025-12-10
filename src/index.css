@@ -1,0 +1,18 @@
+@import url(https://db.onlinewebfonts.com/c/7f84c82115f70a63b5307518164b53dc?family=A2+CWM+WEB+Bold);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "A2 CWM WEB Bold";
+}
+
+body {
+  background-color: #131416;
+}
+
+.App{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}

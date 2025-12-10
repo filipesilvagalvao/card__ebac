@@ -1,0 +1,48 @@
+/* .card{
+    border: 1px solid #384d5e;
+    width: min(400px, 100%);
+    border-radius: 5px;
+    color: #ddd;
+    position: relative;
+    background-color: #202325;
+}
+
+.card__product{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card__img{
+    width: 100%;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.card__name{
+    background-color: #ffc400;
+    width: 100%;
+    text-align: center;
+    color: #000;
+    padding: 5px 0;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+.card__price{
+    padding: 10px;
+    font-size: 1.5rem;
+}
+
+.card__addCart{
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 1.5rem;
+    background-color: #ffc400;
+    border: none;
+    border-radius: 0 0 0 5px;
+    padding: 5px;
+    cursor: pointer;
+} */
